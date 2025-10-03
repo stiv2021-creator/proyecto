@@ -1,0 +1,451 @@
+.responsive{
+    max-width: 100%;
+    height: auto;
+}
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+
+}
+body{
+    background-color: black;
+    max-width: 100%;
+}
+.cabeza{
+display: grid;
+grid-template-columns: 20% 70% 10% ;
+place-items: center;
+height: 120px;
+
+}
+.logo{
+    width: 180px;
+    height: 120px;
+}
+
+
+header .bg-video {
+ position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 45%;
+  object-fit: cover;
+  z-index: -1;
+  filter: brightness(0.45);
+ 
+}
+
+.titulo1{
+    color: white;
+}
+
+.botoncompra {
+  background: #39ff14; /* verde neón gamer */
+  color: #000;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px; /* espacio entre ícono y texto */
+  text-decoration: none; /* evita subrayado si es <a> */
+  box-shadow: 0 0 10px #39ff14, 0 0 20px #000000;
+}
+
+.botoncompra:hover {
+  background: #00ff88; /* verde más brillante */
+  box-shadow: 0 0 15px #00ff88, 0 0 35px #00ff88;
+  transform: scale(1.1);
+}
+
+
+/* Frase debajo del header */
+.frase1 {
+  text-align: left;
+  font-size: 20px;
+  font-weight: bold;
+  color: #ffffff; /* verde neón gamer */
+  text-shadow: 0 0 10px #00b4d8, 0 0 20px #00b4d8;
+  margin: 15px 0 20px 0;
+}
+
+/* Barra gamer */
+.barra {
+  background: transparent; /* fondo oscuro */
+  padding: 15px 0;
+}
+
+.barra ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin: 0;
+  padding: 0;
+}
+
+.barra ul li {
+  position: relative; /* necesario para submenús */
+}
+
+/* Estilo a los links */
+.barra ul li a {
+  color: #fff; /* blanco */
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none; /* quita subrayado */
+  transition: 0.3s;
+  position: relative;
+}
+
+/* Efecto hover gamer */
+.barra ul li a:hover {
+  color: #00b4d8; /* azul eléctrico */
+  text-shadow: 0 0 10px #00b4d8, 0 0 20px #00b4d8;
+  transform: scale(1.1);
+}
+
+/* ---------- SUBMENÚ ---------- */
+.barra ul li ul {
+  display: none; /* oculto por defecto */
+  position: absolute;
+  top: 100%; /* aparece debajo */
+  left: 0;
+  background: rgba(0, 0, 0, 0.9); /* fondo gamer */
+  padding: 10px 0;
+  list-style: none;
+  min-width: 180px;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 180, 216, 0.6);
+  z-index: 1000;
+}
+
+.barra ul li ul li {
+  display: block;
+  padding: 8px 20px;
+}
+
+.barra ul li ul li a {
+  font-size: 14px;
+  font-weight: normal;
+  color: #fff;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+/* Hover en opciones del submenú */
+.barra ul li ul li a:hover {
+  color: #00b4d8;
+  text-shadow: 0 0 5px #00b4d8, 0 0 10px #00b4d8;
+}
+
+/* Mostrar el submenú cuando paso el mouse */
+.barra ul li:hover ul {
+  display: block;
+}
+
+.titulo2{
+    background: linear-gradient(135deg,
+    rgb(255, 255, 255) 0%,
+    rgb(0, 255, 255) 25%,
+    rgb(147, 0, 255) 75%,
+    rgb(186, 85, 211) 100%
+  );
+    color: white;
+    width: 100%;
+    text-align: center;
+    margin: 0;
+}    
+
+.carrusel{
+ width: 100%;
+  height: 100%; 
+    overflow: hidden;
+  position: relative;
+    
+}
+
+.carrusel1{
+    display: flex;
+    width: 100%;
+  animation: slideAnimation 10s infinite;
+  animation-timing-function: ease-in-out;
+  
+
+}
+.slide {
+  flex: 0 0 100%;
+  height: 100%;
+}
+.carrusel1 img {
+ width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  
+}
+    
+ @keyframes slideAnimation {
+  0%   { transform: translateX(0%); }
+  12.5% { transform: translateX(0%); }
+
+  12.6% { transform: translateX(-100%); }
+  25%   { transform: translateX(-100%); }
+
+  25.1% { transform: translateX(-200%); }
+  37.5% { transform: translateX(-200%); }
+
+  37.6% { transform: translateX(-300%); }
+  50%   { transform: translateX(-300%); }
+
+  50.1% { transform: translateX(-400%); }
+  62.5% { transform: translateX(-400%); }
+
+  62.6% { transform: translateX(-500%); }
+  75%   { transform: translateX(-500%); }
+
+  75.1% { transform: translateX(-600%); }
+  87.5% { transform: translateX(-600%); }
+
+  87.6% { transform: translateX(-700%); }
+  100%  { transform: translateX(-700%); }
+}
+.titulo3{
+    background: linear-gradient(135deg,
+    rgb(255, 255, 255) 0%,
+    rgb(0, 255, 255) 25%,
+    rgb(147, 0, 255) 75%,
+    rgb(186, 85, 211) 100%
+  );
+  text-align: center;
+  color: white;
+}    
+
+.card-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* se adapta */
+    gap: 20px;
+    padding: 20px;
+    
+}
+.card {
+      max-width: 80%;          /* ya no fijo en 300px */
+      border-radius: 12px;
+      overflow: hidden;
+      background: #1a1a1a;
+      box-shadow: 0 4px 45px #00b4d8;
+      transition: all 0.3s ease;
+          
+      
+}
+.card-container :hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 45px #ff004c;
+  filter: brightness(1.05);
+    
+}
+
+.carruselsec2 {
+  width: 100%;        /* se ajusta al tamaño de la card */
+  height: auto;
+  aspect-ratio: 4/3;  /* mantiene proporción sin distorsión */
+  overflow: hidden;
+  position: relative;
+ }
+
+.slides {
+      display: flex;
+      width: 400%;
+      height: 100%;
+      animation: cambio 12s infinite;
+}
+
+.slides img {
+      width: 26%;
+      height: 100%;
+      background-size: cover;
+      background-position: center center;
+
+    }
+@keyframes cambio {
+      0%   { transform: translateX(0); }
+      20%  { transform: translateX(0); }
+      25%  { transform: translateX(-400px); }
+      35%  { transform: translateX(-400px); }
+      50%  { transform: translateX(-800px); }
+      60%  { transform: translateX(-800px); }
+      65%  { transform: translateX(-1200px); }
+      75%  { transform: translateX(-1200px); }
+    
+      
+      
+    }
+.card-content {
+      padding: 15px;
+      text-align: center;
+}
+
+.card-content h3 {
+      margin: 10px 0;
+      font-size: 1.2rem;
+      color: #ffffff;
+}
+
+.card-content h2 {
+  color: #22ff00;
+}
+.card-content h4 {
+  color: rgb(198, 0, 0);
+  text-decoration: line-through;
+}
+
+.card-content p {
+      font-size: 0.9rem;
+      color: #bbbbbb;
+}
+/* Estilo base para todos los botones */
+button {
+  padding: 12px 20px;
+  margin: 10px 5px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: bold;
+  text-transform: uppercase;
+  cursor: pointer;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+/* Botón de "Más Información" - Azul neón */
+.botoninfo {
+  background: #00b4d8;
+  color: #fff;
+  box-shadow: 0 0 8px #00b4d8, 0 0 16px #00b4d8;
+  padding: 12px 20px;
+  margin: 10px 5px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: bold;
+  text-transform: uppercase;
+  cursor: pointer;
+  border: none;
+  transition: all 0.3s ease;
+  text-decoration: none; /* Para que <a> no tenga subrayado */
+  display: inline-block; /* Para que <a> se comporte como botón */
+}
+
+.botoninfo:hover {
+  background: #0077ff;
+  box-shadow: 0 0 15px #0077ff, 0 0 30px #0077ff;
+  transform: scale(1.05);
+}
+
+.botonmas {
+  background:  #39ff14; /* rojo gamer */
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px; /* espacio entre ícono y texto */
+  text-decoration: none; /* quita subrayado de <a> */
+  box-shadow: 0 0 10px rgba(255, 0, 76, 0.7);
+  position: relative;
+  left: 44%;
+  bottom: 10px;
+  
+}
+
+.botonmas:hover {
+  background: linear-gradient(135deg, #ff4b2b, #ff004c);
+  box-shadow: 0 0 20px rgba(255, 0, 76, 1), 0 0 40px rgba(255, 0, 76, 0.6);
+  transform: scale(1.05);
+}
+/* Footer principal */
+.footer {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  background: #0a0a0a;
+  color: #fff;
+  padding: 30px 20px;
+  flex-wrap: wrap;
+  border-top: 3px solid #00b4d8;
+  box-shadow: 0 -4px 15px rgba(0, 180, 216, 0.6);
+}
+
+.footer-col {
+  flex: 1 1 200px;
+  margin: 10px;
+}
+
+.footer h3 {
+  font-size: 1.5rem;
+  color: #39ff14; /* Verde neón gamer */
+  text-shadow: 0 0 8px #39ff14, 0 0 16px #39ff14;
+  margin-bottom: 10px;
+}
+
+.footer h4 {
+  font-size: 1.2rem;
+  color: #ff004c;
+  text-shadow: 0 0 8px #ff004c, 0 0 16px #ff004c;
+  margin-bottom: 10px;
+}
+
+.footer p {
+  color: #ccc;
+  font-size: 0.9rem;
+}
+
+.footer ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer ul li {
+  margin-bottom: 8px;
+}
+
+.footer ul li a {
+  color: #fff;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer ul li a:hover {
+  color: #00b4d8;
+  text-shadow: 0 0 10px #00b4d8;
+}
+
+/* Redes sociales */
+.social-icons a {
+  margin: 0 8px;
+  font-size: 1.3rem;
+  color: #fff;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #39ff14;
+  text-shadow: 0 0 12px #39ff14, 0 0 24px #39ff14;
+}
+
+/* Parte inferior */
+.footer-bottom {
+  background: #000;
+  text-align: center;
+  padding: 12px
+}
